@@ -1,0 +1,49 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Goat's Big Adventure 🐐</title>
+    <link rel="stylesheet" href="game.css">
+</head>
+<body>
+    <main id="game-container">
+        <canvas id="gameCanvas"></canvas>
+
+        <div id="game-hud">
+            <div>⭐ <span id="score">0</span></div>
+            <div id="level-name">WORLD 1-1</div>
+            <div>❤️ <span id="lives">3</span></div>
+        </div>
+
+        <section id="start-screen" class="screen">
+            <h1>GOAT'S BIG ADVENTURE</h1>
+            <p>A little adventure made just for Lexy 💗</p>
+            <button id="start-button">START GAME</button>
+        </section>
+
+        <section id="level-screen" class="screen hidden">
+            <h1 id="level-title">WORLD COMPLETE!</h1>
+            <p id="level-description">Amazing job!</p>
+            <button id="next-level-button">NEXT WORLD</button>
+        </section>
+
+        <section id="victory-screen" class="screen hidden">
+            <h1>YOU DID IT! 🐐</h1>
+            <p>You completed the adventure!</p>
+            <button id="play-again-button">PLAY AGAIN</button>
+        </section>
+
+        <div id="mobile-controls">
+            <div class="movement-buttons">
+                <button id="left-button" aria-label="Move left">◀</button>
+                <button id="right-button" aria-label="Move right">▶</button>
+            </div>
+            <button id="jump-button" aria-label="Jump">JUMP</button>
+        </div>
+    </main>
+
+    <script src="game.js" defer></script>
+</body>
+</html>
