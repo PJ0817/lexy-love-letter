@@ -7,7 +7,6 @@
     <title>A Little Letter for Lexy 🤍</title>
     <link rel="stylesheet" href="style.css">
 
-    <!-- Playlist Button Styling -->
     <style>
         .playlist-invitation {
             margin-top: 30px;
@@ -35,6 +34,53 @@
         .playlist-button:hover {
             background: #f8dce8;
             color: #895b70;
+            transform: translateY(-2px);
+        }
+
+        /* Mystery Room Invitation */
+        .mystery-invitation {
+            margin-top: 35px;
+            padding: 25px 15px;
+            background: #111827;
+            border: 1px solid #b99a56;
+            border-radius: 15px;
+            color: #f5e8c8;
+            text-align: center;
+        }
+
+        .mystery-label {
+            color: #c5a76a;
+            font-size: 11px;
+            letter-spacing: 3px;
+            margin-bottom: 12px;
+        }
+
+        .mystery-invitation h2 {
+            color: #f5e8c8;
+            margin-bottom: 12px;
+        }
+
+        .mystery-invitation p {
+            color: #d2c7b2;
+            line-height: 1.6;
+            margin-bottom: 18px;
+        }
+
+        .mystery-button {
+            display: inline-block;
+            padding: 13px 23px;
+            background: #c5a76a;
+            color: #111827;
+            text-decoration: none;
+            border-radius: 5px;
+            font-size: 14px;
+            font-weight: bold;
+            letter-spacing: 1px;
+            transition: all 0.3s ease;
+        }
+
+        .mystery-button:hover {
+            background: #ead5a3;
             transform: translateY(-2px);
         }
     </style>
@@ -124,7 +170,6 @@
 
                 <!-- Personal Playlist -->
                 <div class="playlist-invitation">
-
                     <p>
                         And because one little surprise wasn't enough... 🥹
                     </p>
@@ -132,7 +177,6 @@
                     <a href="playlist.html" class="playlist-button">
                         Listen to Your Little Playlist 🤍
                     </a>
-
                 </div>
 
                 <!-- Little Flower Garden -->
@@ -140,12 +184,30 @@
                     <p>A little more something special awaits you... 🤍</p>
                     <a href="garden.html">Visit My Little Garden 🌷</a>
                 </div>
-                                <!-- Birthday Surprise -->
+
+                <!-- Birthday Surprise -->
                 <div class="playlist-invitation">
                     <p>And there's one more surprise waiting for you... 🎂</p>
 
                     <a href="birthday.html" class="playlist-button">
                         Open Your Birthday Surprise 🎁
+                    </a>
+                </div>
+
+                <!-- Mystery Room -->
+                <div class="mystery-invitation">
+                    <p class="mystery-label">CASE NO. 0017</p>
+
+                    <h2>A Mystery Awaits, Detective. 🔎</h2>
+
+                    <p>
+                        A secret is waiting to be uncovered.
+                        Follow the clues, examine the evidence,
+                        and see if you can solve the mystery.
+                    </p>
+
+                    <a href="mystery-room/" class="mystery-button">
+                        ENTER THE MYSTERY ROOM
                     </a>
                 </div>
 
