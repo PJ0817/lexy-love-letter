@@ -1,0 +1,1315 @@
+/* =========================================
+   A LITTLE PLACE OF PEACE
+   Complete devotional website stylesheet
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --cream: #faf9f5;
+    --ivory: #fffefa;
+    --sage: #91a48c;
+    --sage-dark: #526b56;
+    --sage-light: #edf0e7;
+    --blush: #a77f83;
+    --text: #536052;
+    --muted: #899083;
+    --border: #e9e7da;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--cream);
+    color: var(--text);
+    line-height: 1.7;
+}
+
+button,
+input,
+textarea {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+/* HEADER */
+
+.site-header {
+    width: 100%;
+    background: rgba(255, 254, 250, 0.96);
+    border-bottom: 1px solid var(--border);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.header-inner {
+    max-width: 1150px;
+    margin: auto;
+    padding: 18px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 21px;
+    font-weight: 600;
+    color: var(--sage-dark);
+    text-decoration: none;
+}
+
+.main-nav {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.main-nav a {
+    text-decoration: none;
+    color: var(--text);
+    font-size: 13px;
+    transition: color 0.2s;
+}
+
+.main-nav a:hover {
+    color: var(--blush);
+}
+
+/* HERO */
+
+.hero {
+    min-height: 570px;
+    padding: 100px 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background:
+        linear-gradient(rgba(250,249,245,.72), rgba(250,249,245,.88)),
+        radial-gradient(circle at 20% 20%, #e7eadf, transparent 45%),
+        radial-gradient(circle at 80% 75%, #f1e5e2, transparent 45%);
+}
+
+.hero-content {
+    max-width: 720px;
+}
+
+.eyebrow {
+    color: var(--blush);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 18px;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(38px, 6vw, 62px);
+    font-weight: 500;
+    line-height: 1.2;
+    color: var(--sage-dark);
+    margin-bottom: 15px;
+}
+
+.hero-reference {
+    color: var(--blush);
+    font-size: 15px;
+    margin-bottom: 24px;
+}
+
+.hero-description {
+    max-width: 550px;
+    margin: 0 auto 30px;
+    color: #727b6e;
+    font-size: 15px;
+}
+
+.primary-button {
+    display: inline-block;
+    padding: 13px 27px;
+    background: var(--sage-dark);
+    color: white;
+    border: none;
+    border-radius: 30px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+.primary-button:hover {
+    background: #405744;
+    transform: translateY(-2px);
+}
+
+/* GENERAL SECTIONS */
+
+.section {
+    padding: 85px 25px;
+}
+
+.section-heading {
+    max-width: 650px;
+    margin: 0 auto 40px;
+    text-align: center;
+}
+
+.section-heading h2,
+.prayer-content h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(29px, 4vw, 39px);
+    color: var(--sage-dark);
+    font-weight: 500;
+    line-height: 1.3;
+    margin-bottom: 12px;
+}
+
+.section-heading > p:last-child {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+/* DAILY VERSE */
+
+.daily-verse-section {
+    background: #f3f2e9;
+}
+
+.verse-card {
+    max-width: 760px;
+    margin: auto;
+    padding: 45px;
+    background: var(--ivory);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 12px 35px rgba(67,82,63,.05);
+}
+
+.verse-date {
+    color: var(--blush);
+    font-size: 12px;
+    margin-bottom: 25px;
+}
+
+.verse-card blockquote {
+    font-family: 'Playfair Display', serif;
+    color: var(--sage-dark);
+    font-size: clamp(22px, 3vw, 29px);
+    line-height: 1.7;
+}
+
+.verse-reference {
+    color: var(--blush);
+    font-size: 14px;
+    font-weight: 700;
+    margin-top: 20px;
+}
+
+.verse-reflection {
+    color: var(--muted);
+    font-size: 14px;
+    margin-top: 18px;
+}
+
+.save-verse-button {
+    display: block;
+    margin: 25px auto 15px;
+    padding: 11px 22px;
+    border: 1px solid #dce4d6;
+    border-radius: 25px;
+    background: var(--sage-light);
+    color: var(--sage-dark);
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.save-verse-button:hover {
+    background: #e0e8dc;
+}
+
+.translation-note {
+    margin-top: 20px;
+    color: #a0a294;
+    font-size: 11px;
+}
+
+/* SAVED VERSES */
+
+.saved-verses-section {
+    background: var(--cream);
+}
+
+.saved-verses-list {
+    max-width: 850px;
+    margin: auto;
+    display: grid;
+    gap: 16px;
+}
+
+.saved-verse-card {
+    padding: 25px;
+    background: var(--ivory);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+}
+
+.saved-verse-card blockquote {
+    font-family: 'Playfair Display', serif;
+    font-size: 19px;
+    color: var(--sage-dark);
+}
+
+.saved-verse-card p {
+    margin-top: 10px;
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.saved-verse-card button {
+    margin-top: 15px;
+}
+
+.empty-state {
+    padding: 35px 20px;
+    text-align: center;
+    background: var(--ivory);
+    border: 1px solid var(--border);
+    border-radius: 15px;
+}
+
+.empty-icon {
+    display: block;
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+.empty-state h3 {
+    font-family: 'Playfair Display', serif;
+    color: var(--sage-dark);
+    margin-bottom: 7px;
+}
+
+.empty-state p {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+/* ENCOURAGEMENT */
+
+.encouragement-section {
+    background: #f3f2e9;
+}
+
+.encouragement-grid {
+    max-width: 1000px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.encouragement-card {
+    padding: 30px 25px;
+    background: var(--ivory);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    text-align: center;
+    transition: 0.2s;
+}
+
+.encouragement-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 22px rgba(67,82,63,.06);
+}
+
+.encouragement-icon {
+    display: block;
+    font-size: 28px;
+    margin-bottom: 12px;
+}
+
+.encouragement-card h3 {
+    font-family: 'Playfair Display', serif;
+    color: var(--sage-dark);
+    font-size: 22px;
+    margin-bottom: 9px;
+}
+
+.encouragement-card p {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+/* PERSONAL JOURNAL */
+
+.notes-section {
+    background: var(--cream);
+}
+
+.notes-card {
+    max-width: 750px;
+    margin: auto;
+    padding: 35px;
+    background: var(--ivory);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+}
+
+.notes-intro {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.notes-icon {
+    font-size: 28px;
+}
+
+.notes-intro h3,
+.saved-notes-area h3 {
+    font-family: 'Playfair Display', serif;
+    color: var(--sage-dark);
+    font-size: 23px;
+    margin: 8px 0;
+}
+
+.notes-intro p,
+.saved-notes-description {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.notes-card form {
+    display: flex;
+    flex-direction: column;
+}
+
+.notes-card label {
+    color: var(--sage-dark);
+    font-size: 13px;
+    font-weight: 700;
+    margin: 17px 0 7px;
+}
+
+.notes-card input,
+.notes-card textarea {
+    width: 100%;
+    padding: 13px;
+    background: #fcfbf7;
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    color: var(--text);
+    outline: none;
+}
+
+.notes-card input:focus,
+.notes-card textarea:focus {
+    border-color: var(--sage);
+    box-shadow: 0 0 0 3px rgba(145,164,140,.12);
+}
+
+.notes-card textarea {
+    resize: vertical;
+    line-height: 1.7;
+}
+
+.save-note-button {
+    align-self: flex-start;
+    margin-top: 22px;
+}
+
+.notes-storage-notice {
+    margin-top: 20px;
+    color: var(--muted);
+    font-size: 11px;
+    text-align: center;
+}
+
+.saved-notes-area {
+    max-width: 750px;
+    margin: 50px auto 0;
+    text-align: center;
+}
+
+#saved-notes-list {
+    display: grid;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.saved-note-card {
+    padding: 24px;
+    background: var(--ivory);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    text-align: left;
+}
+
+.saved-note-card h4 {
+    font-family: 'Playfair Display', serif;
+    color: var(--sage-dark);
+    font-size: 20px;
+}
+
+.saved-note-card p {
+    margin-top: 10px;
+    color: var(--muted);
+    font-size: 13px;
+    white-space: pre-wrap;
+}
+
+/* PRAYER */
+
+.prayer-section {
+    background: #e9ede4;
+    text-align: center;
+}
+
+.prayer-content {
+    max-width: 700px;
+    margin: auto;
+}
+
+.prayer-content blockquote {
+    margin: 25px auto 15px;
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    line-height: 1.7;
+    color: var(--sage-dark);
+}
+
+.prayer-reference {
+    color: var(--blush);
+    font-weight: 700;
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+.prayer-content > p:last-child {
+    color: #727b6e;
+    font-size: 14px;
+}
+
+/* FOOTER */
+
+.site-footer {
+    padding: 30px 20px;
+    background: #fffefa;
+    text-align: center;
+    border-top: 1px solid var(--border);
+}
+
+.site-footer p {
+    color: var(--muted);
+    font-size: 12px;
+    margin: 5px 0;
+}
+
+/* =========================================
+   SCRIPTURE STUDY - CLICKABLE CATEGORIES
+========================================= */
+
+[hidden] {
+    display: none !important;
+}
+
+.encouragement-card {
+    padding: 0;
+    overflow: hidden;
+}
+
+.encouragement-card-button {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+    padding: 30px 22px;
+    background: transparent;
+    border: none;
+    text-align: center;
+    color: inherit;
+}
+
+.encouragement-card-button:focus-visible {
+    outline: 3px solid var(--sage);
+    outline-offset: -5px;
+    border-radius: 16px;
+}
+
+.study-link {
+    display: inline-block;
+    margin-top: 18px;
+    color: var(--blush);
+    font-size: 13px;
+    font-weight: 700;
+}
+
+/* SCRIPTURE STUDY SECTION */
+
+.scripture-study-section {
+    background: var(--cream);
+    padding: 70px 25px;
+}
+
+.study-back-button {
+    display: block;
+    margin: 0 auto 35px;
+    padding: 10px 20px;
+    background: var(--sage-light);
+    color: #617761;
+    border: 1px solid #dce4d6;
+    border-radius: 25px;
+    font-size: 13px;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+.study-back-button:hover {
+    background: #e0e8dc;
+    transform: translateY(-2px);
+}
+
+.scripture-choices-area,
+.saved-studies-area {
+    max-width: 850px;
+    margin: 0 auto 55px;
+}
+
+.scripture-choices-area > h3,
+.saved-studies-area > h3 {
+    font-family: 'Playfair Display', serif;
+    color: var(--sage-dark);
+    font-size: 27px;
+    text-align: center;
+    margin-bottom: 8px;
+}
+
+.scripture-choices-area > p {
+    color: var(--muted);
+    text-align: center;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+.scripture-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.scripture-choice-card {
+    display: block;
+    width: 100%;
+    padding: 23px;
+    background: var(--ivory);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    text-align: left;
+    color: var(--sage-dark);
+    transition: 0.2s;
+}
+
+.scripture-choice-card:hover {
+    border-color: var(--sage);
+    transform: translateY(-3px);
+    box-shadow: 0 8px 22px rgba(67,82,63,.07);
+}
+
+.scripture-choice-card:focus-visible {
+    outline: 3px solid var(--sage);
+    outline-offset: 3px;
+}
+
+.scripture-choice-card h4 {
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+    margin-bottom: 7px;
+    color: var(--sage-dark);
+}
+
+.scripture-choice-card p {
+    font-size: 13px;
+    color: var(--muted);
+    line-height: 1.6;
+}
+
+/* SELECTED SCRIPTURE */
+
+.scripture-reading-card {
+    max-width: 850px;
+    margin: 0 auto 65px;
+    padding: 42px;
+    background: var(--ivory);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    box-shadow: 0 12px 35px rgba(67,82,63,.05);
+}
+
+.scripture-reading-card > h3 {
+    font-family: 'Playfair Display', serif;
+    text-align: center;
+    font-size: 29px;
+    color: var(--sage-dark);
+    margin-bottom: 20px;
+}
+
+.scripture-reading-card > blockquote {
+    padding: 25px;
+    background: #f3f2e9;
+    border-left: 4px solid var(--sage);
+    border-radius: 12px;
+    color: #536b57;
+    font-family: 'Playfair Display', serif;
+    font-size: 21px;
+    line-height: 1.8;
+    text-align: center;
+}
+
+.scripture-reading-card .translation-note {
+    text-align: center;
+}
+
+/* SCRIPTURE ANNOTATIONS */
+
+.scripture-annotation-area {
+    margin-top: 40px;
+    display: flex;
+    flex-direction: column;
+}
+
+.scripture-annotation-area h3 {
+    font-family: 'Playfair Display', serif;
+    color: var(--sage-dark);
+    font-size: 25px;
+    margin-bottom: 8px;
+}
+
+.scripture-annotation-area > p {
+    color: var(--muted);
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.scripture-annotation-area label {
+    font-size: 13px;
+    color: #586d59;
+    font-weight: 700;
+    margin: 20px 0 8px;
+}
+
+.scripture-annotation-area textarea {
+    width: 100%;
+    min-height: 130px;
+    padding: 15px;
+    border: 1px solid #e3e4d9;
+    border-radius: 10px;
+    background: #fcfbf7;
+    color: #465648;
+    outline: none;
+    resize: vertical;
+    line-height: 1.7;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.scripture-annotation-area textarea:focus {
+    border-color: var(--sage);
+    box-shadow: 0 0 0 3px rgba(145,164,140,.13);
+}
+
+.scripture-annotation-area textarea::placeholder {
+    color: #b1b4a8;
+}
+
+#save-scripture-study {
+    align-self: flex-start;
+    margin-top: 25px;
+}
+
+.study-save-message {
+    margin-top: 12px;
+    color: #657c65;
+    font-size: 13px;
+}
+
+/* SAVED SCRIPTURE STUDIES */
+
+#saved-scripture-studies {
+    display: grid;
+    gap: 18px;
+}
+
+.saved-scripture-study-card {
+    padding: 25px;
+    background: var(--ivory);
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--sage);
+    border-radius: 14px;
+}
+
+.saved-scripture-study-card h4 {
+    font-family: 'Playfair Display', serif;
+    color: var(--sage-dark);
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+.saved-scripture-study-card p {
+    color: #727b6e;
+    font-size: 14px;
+    line-height: 1.8;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    margin-top: 10px;
+}
+
+.saved-scripture-study-card strong {
+    color: #586d59;
+}
+
+.saved-study-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 18px;
+    flex-wrap: wrap;
+}
+
+.saved-study-actions button {
+    padding: 8px 16px;
+    border-radius: 22px;
+    font-size: 12px;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+.edit-study-button {
+    background: var(--sage-light);
+    color: #657c65;
+    border: 1px solid #dce4d6;
+}
+
+.edit-study-button:hover {
+    background: #e0e8dc;
+}
+
+.delete-study-button {
+    background: transparent;
+    color: var(--blush);
+    border: 1px solid #e9d9d7;
+}
+
+.delete-study-button:hover {
+    background: #f8eeee;
+}
+
+/* MOBILE */
+
+@media (max-width: 650px) {
+    .header-inner {
+        flex-direction: column;
+        padding: 15px;
+    }
+
+    .main-nav {
+        justify-content: center;
+        gap: 14px;
+    }
+
+    .hero {
+        min-height: 480px;
+        padding: 75px 20px;
+    }
+
+    .section {
+        padding: 60px 18px;
+    }
+
+    .verse-card,
+    .notes-card {
+        padding: 25px 18px;
+    }
+
+    .encouragement-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .scripture-list {
+        grid-template-columns: 1fr;
+    }
+
+    .scripture-reading-card {
+        padding: 25px 18px;
+    }
+
+    .scripture-reading-card > blockquote {
+        padding: 20px 15px;
+        font-size: 19px;
+    }
+
+    .scripture-reading-card > h3 {
+        font-size: 25px;
+    }
+
+    .scripture-annotation-area h3 {
+        font-size: 22px;
+    }
+
+    #save-scripture-study {
+        width: 100%;
+        text-align: center;
+    }
+
+    .saved-scripture-study-card {
+        padding: 20px 17px;
+    }
+
+    .save-note-button {
+        width: 100%;
+        text-align: center;
+    }
+}
+
+/* =========================================
+   VISUAL REDESIGN - BOTANICAL DEVOTIONAL
+   ========================================= */
+
+:root {
+    --cream: #f8f7f1;
+    --ivory: #fffefa;
+    --sage: #91a48c;
+    --sage-dark: #526b56;
+    --sage-light: #edf0e7;
+    --blush: #b48687;
+    --text: #536052;
+    --muted: #899083;
+    --border: #e9e7da;
+}
+
+/* HEADER */
+
+.site-header {
+    background: rgba(255, 254, 250, 0.94);
+    backdrop-filter: blur(12px);
+    box-shadow: 0 3px 18px rgba(67, 82, 63, 0.035);
+}
+
+.header-inner {
+    padding-top: 15px;
+    padding-bottom: 15px;
+}
+
+.logo {
+    font-size: 23px;
+    letter-spacing: -0.5px;
+}
+
+.main-nav a {
+    position: relative;
+    padding: 7px 0;
+    font-weight: 500;
+}
+
+.main-nav a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0;
+    height: 1px;
+    background: var(--blush);
+    transition: width 0.25s ease;
+}
+
+.main-nav a:hover::after {
+    width: 100%;
+}
+
+/* HERO REDESIGN */
+
+.hero {
+    position: relative;
+    min-height: 490px;
+    overflow: hidden;
+    padding: 75px 25px;
+    background:
+        radial-gradient(ellipse at 8% 35%, rgba(194, 207, 183, 0.32), transparent 35%),
+        radial-gradient(ellipse at 92% 75%, rgba(224, 195, 190, 0.28), transparent 35%),
+        linear-gradient(135deg, #fbfaf5, #f5f4ec 55%, #faf5f1);
+}
+
+.hero::before,
+.hero::after {
+    content: "❧";
+    position: absolute;
+    color: rgba(117, 143, 111, 0.15);
+    font-family: Georgia, serif;
+    font-size: 180px;
+    line-height: 1;
+    pointer-events: none;
+}
+
+.hero::before {
+    left: 5%;
+    top: 13%;
+    transform: rotate(-35deg);
+}
+
+.hero::after {
+    right: 5%;
+    bottom: 8%;
+    transform: rotate(145deg);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+    max-width: 760px;
+}
+
+.hero h1 {
+    font-size: clamp(40px, 6vw, 68px);
+    letter-spacing: -1.5px;
+}
+
+.hero-description {
+    line-height: 1.9;
+    font-size: 15px;
+}
+
+.eyebrow {
+    letter-spacing: 3.5px;
+}
+
+/* BUTTONS */
+
+.primary-button {
+    padding: 14px 30px;
+    box-shadow: 0 5px 15px rgba(82, 107, 86, 0.12);
+}
+
+.primary-button:hover {
+    box-shadow: 0 8px 20px rgba(82, 107, 86, 0.2);
+}
+
+/* SECTION BACKGROUNDS AND HEADINGS */
+
+.section {
+    position: relative;
+    padding: 75px 25px;
+}
+
+.section-heading {
+    margin-bottom: 35px;
+}
+
+.section-heading h2,
+.prayer-content h2 {
+    letter-spacing: -0.5px;
+}
+
+.daily-verse-section,
+.encouragement-section {
+    background:
+        radial-gradient(ellipse at 5% 15%, rgba(217, 225, 207, 0.35), transparent 40%),
+        #f0f1e9;
+}
+
+.saved-verses-section,
+.notes-section {
+    background: #faf9f5;
+}
+
+.prayer-section {
+    background:
+        radial-gradient(ellipse at 85% 15%, rgba(230, 207, 203, 0.32), transparent 40%),
+        linear-gradient(135deg, #e9ede4, #f2f0e9);
+}
+
+/* DAILY VERSE CARD */
+
+.verse-card {
+    border-radius: 24px;
+    box-shadow: 0 16px 45px rgba(67, 82, 63, 0.07);
+    padding: 50px 45px;
+}
+
+.verse-card blockquote {
+    line-height: 1.65;
+}
+
+.verse-date {
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    font-weight: 700;
+}
+
+/* GENERAL CARDS */
+
+.verse-card,
+.saved-verse-card,
+.encouragement-card,
+.notes-card,
+.scripture-reading-card,
+.saved-scripture-study-card,
+.empty-state {
+    box-shadow: 0 10px 35px rgba(67, 82, 63, 0.045);
+}
+
+.saved-verse-card,
+.saved-note-card,
+.saved-scripture-study-card {
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.saved-verse-card:hover,
+.saved-note-card:hover,
+.saved-scripture-study-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 28px rgba(67, 82, 63, 0.075);
+}
+
+/* SCRIPTURE CATEGORY CARDS */
+
+.encouragement-card {
+    border-radius: 20px;
+    background: rgba(255, 254, 250, 0.92);
+    border: 1px solid rgba(220, 224, 210, 0.9);
+}
+
+.encouragement-card-button {
+    min-height: 190px;
+    padding: 35px 25px;
+}
+
+.encouragement-icon {
+    width: 58px;
+    height: 58px;
+    display: grid;
+    place-items: center;
+    margin-bottom: 15px;
+    background: #f0f2e9;
+    border-radius: 50%;
+    font-size: 27px;
+}
+
+.encouragement-card h3 {
+    font-size: 24px;
+}
+
+.study-link {
+    letter-spacing: 0.3px;
+}
+
+/* BIBLE SEARCH AREA */
+
+.top-bible-search-section {
+    background:
+        radial-gradient(ellipse at 90% 15%, rgba(226, 206, 201, 0.22), transparent 38%),
+        #fbfaf6;
+}
+
+.scripture-search-area {
+    max-width: 850px;
+    margin: 0 auto 35px;
+    padding: 35px;
+    background: var(--ivory);
+    border: 1px solid var(--border);
+    border-radius: 22px;
+    box-shadow: 0 12px 35px rgba(67, 82, 63, 0.055);
+    text-align: center;
+}
+
+.scripture-search-area h3 {
+    font-family: 'Playfair Display', serif;
+    color: var(--sage-dark);
+    font-size: 27px;
+    margin-bottom: 8px;
+}
+
+.scripture-search-area > p {
+    color: var(--muted);
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.scripture-search-form {
+    display: flex;
+    gap: 12px;
+    max-width: 650px;
+    margin: 0 auto;
+}
+
+.scripture-search-form input {
+    flex: 1;
+    min-width: 0;
+    padding: 14px 17px;
+    border: 1px solid var(--border);
+    border-radius: 30px;
+    background: #fcfbf7;
+    color: var(--text);
+    outline: none;
+}
+
+.scripture-search-form input:focus {
+    border-color: var(--sage);
+    box-shadow: 0 0 0 3px rgba(145, 164, 140, 0.13);
+}
+
+.scripture-search-form button {
+    white-space: nowrap;
+}
+
+.top-bible-search-section .scripture-reading-card {
+    margin-top: 30px;
+}
+
+/* SCRIPTURE READING */
+
+.scripture-reading-card {
+    border-radius: 22px;
+    box-shadow: 0 14px 40px rgba(67, 82, 63, 0.06);
+}
+
+.scripture-reading-card > blockquote {
+    background: linear-gradient(135deg, #f1f2e9, #f8f5f0);
+    border-left-width: 3px;
+    border-radius: 14px;
+    padding: 30px;
+}
+
+/* ANNOTATION FIELDS */
+
+.scripture-annotation-area textarea,
+.notes-card input,
+.notes-card textarea {
+    border-radius: 12px;
+    background: #fdfcf8;
+}
+
+.scripture-annotation-area textarea:focus,
+.notes-card input:focus,
+.notes-card textarea:focus {
+    background: #fffefa;
+}
+
+/* SAVED STUDIES */
+
+.saved-studies-area {
+    padding-top: 20px;
+}
+
+.saved-scripture-study-card {
+    border-radius: 17px;
+    background: #fffefa;
+}
+
+/* JOURNAL */
+
+.notes-card {
+    border-radius: 22px;
+    box-shadow: 0 14px 40px rgba(67, 82, 63, 0.06);
+}
+
+.notes-intro {
+    padding-bottom: 20px;
+    border-bottom: 1px solid var(--border);
+}
+
+/* PRAYER */
+
+.prayer-content {
+    padding: 25px 15px;
+}
+
+.prayer-content blockquote {
+    font-size: clamp(22px, 3vw, 29px);
+    line-height: 1.8;
+}
+
+/* FOOTER */
+
+.site-footer {
+    padding: 40px 20px;
+    background: #f7f6ef;
+}
+
+.site-footer p:first-child {
+    font-family: 'Playfair Display', serif;
+    color: var(--sage-dark);
+    font-size: 17px;
+}
+
+/* ACCESSIBILITY */
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+    outline: 3px solid rgba(145, 164, 140, 0.55);
+    outline-offset: 3px;
+}
+
+/* MOBILE REFINEMENTS */
+
+@media (max-width: 650px) {
+    .hero {
+        min-height: 440px;
+        padding: 65px 20px;
+    }
+
+    .hero::before,
+    .hero::after {
+        font-size: 105px;
+        opacity: 0.7;
+    }
+
+    .hero::before {
+        left: -12px;
+    }
+
+    .hero::after {
+        right: -12px;
+    }
+
+    .hero h1 {
+        letter-spacing: -0.7px;
+    }
+
+    .section {
+        padding: 55px 18px;
+    }
+
+    .verse-card {
+        padding: 32px 22px;
+    }
+
+    .scripture-search-area {
+        padding: 27px 18px;
+    }
+
+    .scripture-search-form {
+        flex-direction: column;
+    }
+
+    .scripture-search-form button {
+        width: 100%;
+    }
+
+    .encouragement-card-button {
+        min-height: 170px;
+    }
+}

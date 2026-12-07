@@ -1,0 +1,614 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>A Little Place of Peace 🤍</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <header class="site-header">
+        <div class="header-inner">
+            <a href="#home" class="logo">
+                A Little Place of Peace <span>🤍</span>
+            </a>
+
+            <nav class="main-nav">
+                <a href="#bible-search">Bible Search</a>
+                <a href="#daily-verse">Daily Verse</a>
+                <a href="#saved-verses">Saved Verses</a>
+                <a href="#encouragement">Scripture Study</a>
+                <a href="#notes">My Notes</a>
+                <a href="#prayer">Prayer</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <p class="eyebrow">A MOMENT TO PAUSE</p>
+                <h1>Be still, and know that He is God.</h1>
+                <p class="hero-reference">Psalm 46:10</p>
+
+                <p class="hero-description">
+                    A quiet little corner to spend time with God,
+                    find encouragement in His Word, and give your
+                    heart a moment to breathe.
+                </p>
+
+                <a href="#daily-verse" class="primary-button">
+                    Spend a moment here
+                </a>
+            </div>
+        </section>
+
+        <!-- BIBLE SEARCH -->
+        <section class="section bible-search-section" id="bible-search">
+            <div class="section-heading">
+                <p class="eyebrow">EXPLORE GOD'S WORD</p>
+                <h2>Search the Bible</h2>
+                <p>
+                    Looking for a particular passage?
+                    Find it here and take a moment to reflect on what
+                    God's Word is teaching you.
+                </p>
+            </div>
+
+            <div class="bible-search-card">
+                <form id="top-bible-search-form">
+                    <label for="top-bible-search-input">
+                        What would you like to read?
+                    </label>
+
+                    <div class="bible-search-input-row">
+                        <input
+                            type="text"
+                            id="top-bible-search-input"
+                            placeholder="Example: John 3:16 or Psalm 23"
+                            autocomplete="off"
+                            required
+                        >
+
+                        <button
+                            type="submit"
+                            class="primary-button"
+                        >
+                            Search
+                        </button>
+                    </div>
+                </form>
+
+                <p
+                    id="top-bible-search-message"
+                    class="study-save-message"
+                    aria-live="polite"
+                ></p>
+
+                <div
+                    class="top-bible-reading-card"
+                    id="top-bible-reading-card"
+                    hidden
+                >
+                    <p class="eyebrow">YOUR TIME IN THE WORD</p>
+
+                    <h3 id="top-bible-reference"></h3>
+
+                    <blockquote id="top-bible-text"></blockquote>
+
+                    <p class="translation-note">
+                        Scripture translation: World English Bible (WEB)
+                    </p>
+
+                    <div class="scripture-annotation-area">
+                        <h3>Reflect on this passage 🤍</h3>
+
+                        <p>
+                            Take your time. Write down what stands out,
+                            what you're learning, and what you'd like
+                            to bring to God in prayer.
+                        </p>
+
+                        <label for="top-bible-annotation">
+                            My annotations
+                        </label>
+
+                        <textarea
+                            id="top-bible-annotation"
+                            rows="4"
+                            placeholder="What stands out to you in this passage?"
+                        ></textarea>
+
+                        <label for="top-bible-personal-notes">
+                            My personal notes
+                        </label>
+
+                        <textarea
+                            id="top-bible-personal-notes"
+                            rows="4"
+                            placeholder="What does this passage mean to you?"
+                        ></textarea>
+
+                        <label for="top-bible-prayer">
+                            My prayer
+                        </label>
+
+                        <textarea
+                            id="top-bible-prayer"
+                            rows="4"
+                            placeholder="Is there something you'd like to pray about?"
+                        ></textarea>
+
+                        <button
+                            type="button"
+                            class="primary-button"
+                            id="top-bible-save-study"
+                        >
+                            Save this scripture study 🤍
+                        </button>
+
+                        <p
+                            id="top-bible-save-message"
+                            class="study-save-message"
+                            aria-live="polite"
+                        ></p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="saved-studies-area">
+                <h3>My Saved Bible Searches</h3>
+                <p class="saved-notes-description">
+                    Your saved passages and reflections will be available
+                    in My Scripture Studies below.
+                </p>
+                <a href="#scripture-study" class="study-link">
+                    View my Scripture Studies →
+                </a>
+            </div>
+        </section>
+
+        <!-- DAILY VERSE -->
+        <section class="section daily-verse-section" id="daily-verse">
+            <div class="section-heading">
+                <p class="eyebrow">A LITTLE DAILY REMINDER</p>
+                <h2>Verse of the Day</h2>
+                <p>
+                    A new scripture to reflect on each day.
+                    Take your time with it.
+                </p>
+            </div>
+
+            <div class="verse-card">
+                <p class="verse-date" id="verse-date">
+                    Loading today's date...
+                </p>
+
+                <blockquote id="verse-text">
+                    Preparing today's scripture...
+                </blockquote>
+
+                <p class="verse-reference" id="verse-reference"></p>
+                <p class="verse-reflection" id="verse-reflection"></p>
+
+                <button
+                    type="button"
+                    class="save-verse-button"
+                    id="save-verse-button"
+                >
+                    ♡ Save this verse
+                </button>
+
+                <p class="translation-note">
+                    Scripture translation: World English Bible (WEB)
+                </p>
+            </div>
+        </section>
+
+        <!-- SAVED VERSES -->
+        <section class="section saved-verses-section" id="saved-verses">
+            <div class="section-heading">
+                <p class="eyebrow">SCRIPTURES TO RETURN TO</p>
+                <h2>Verses to Keep Close</h2>
+                <p>
+                    Keep the words that speak to your heart.
+                    You can come back to them whenever you need.
+                </p>
+            </div>
+
+            <div class="saved-verses-list" id="saved-verses-list">
+                <div class="empty-state">
+                    <span class="empty-icon">🤍</span>
+                    <h3>Your collection starts here</h3>
+                    <p>
+                        When you save a daily verse, it will appear here.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SCRIPTURE STUDY CATEGORIES -->
+        <section class="section encouragement-section" id="encouragement">
+            <div class="section-heading">
+                <p class="eyebrow">A REMINDER FOR YOUR HEART</p>
+                <h2>Whatever Your Heart Needs Today</h2>
+                <p>
+                    Choose what your heart needs today.
+                    Explore God's Word and spend some time reflecting.
+                </p>
+            </div>
+
+            <div class="encouragement-grid">
+
+                <article class="encouragement-card">
+                    <button
+                        type="button"
+                        class="encouragement-card-button"
+                        data-category="peace"
+                    >
+                        <span class="encouragement-icon">🌿</span>
+                        <h3>I need peace</h3>
+                        <p>
+                            You don't have to figure everything out today.
+                            Give your worries to God, one moment at a time.
+                        </p>
+                        <span class="study-link">Explore scriptures →</span>
+                    </button>
+                </article>
+
+                <article class="encouragement-card">
+                    <button
+                        type="button"
+                        class="encouragement-card-button"
+                        data-category="strength"
+                    >
+                        <span class="encouragement-icon">🌷</span>
+                        <h3>I need strength</h3>
+                        <p>
+                            Even when you feel weak, you are not walking
+                            through life's challenges alone.
+                        </p>
+                        <span class="study-link">Explore scriptures →</span>
+                    </button>
+                </article>
+
+                <article class="encouragement-card">
+                    <button
+                        type="button"
+                        class="encouragement-card-button"
+                        data-category="grace"
+                    >
+                        <span class="encouragement-icon">🤍</span>
+                        <h3>I need grace</h3>
+                        <p>
+                            Your mistakes do not have to become your identity.
+                            Keep growing, learning, and seeking God.
+                        </p>
+                        <span class="study-link">Explore scriptures →</span>
+                    </button>
+                </article>
+
+                <article class="encouragement-card">
+                    <button
+                        type="button"
+                        class="encouragement-card-button"
+                        data-category="hope"
+                    >
+                        <span class="encouragement-icon">☀️</span>
+                        <h3>I need hope</h3>
+                        <p>
+                            Even when you cannot see what comes next,
+                            you can continue to trust in God's presence.
+                        </p>
+                        <span class="study-link">Explore scriptures →</span>
+                    </button>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- SCRIPTURE STUDY AREA -->
+        <section
+            class="section scripture-study-section"
+            id="scripture-study"
+            hidden
+        >
+            <div class="section-heading">
+                <p class="eyebrow">SPEND TIME IN HIS WORD</p>
+
+                <h2 id="study-category-title">Scripture Study</h2>
+
+                <p id="study-category-description">
+                    Choose a passage to read and reflect on.
+                </p>
+            </div>
+
+            <button
+                type="button"
+                class="study-back-button"
+                id="back-to-categories"
+            >
+                ← Back to categories
+            </button>
+
+            <!-- SEARCH THE BIBLE -->
+            <div class="scripture-search-area">
+                <h3>Search the Bible 📖</h3>
+
+                <p>
+                    Looking for a particular passage?
+                    Enter a book, chapter, or verse below.
+                </p>
+
+                <form
+                    id="scripture-search-form"
+                    class="scripture-search-form"
+                >
+                    <input
+                        type="text"
+                        id="scripture-search-input"
+                        placeholder="Example: John 3:16 or Psalm 23"
+                        autocomplete="off"
+                        required
+                    >
+
+                    <button type="submit" class="primary-button">
+                        Search Scripture
+                    </button>
+                </form>
+
+                <p
+                    id="scripture-search-message"
+                    class="study-save-message"
+                ></p>
+            </div>
+
+            <!-- SCRIPTURE CHOICES -->
+            <div class="scripture-choices-area">
+                <h3>Choose a scripture</h3>
+
+                <p>
+                    Take your time. Select a passage that speaks to you.
+                </p>
+
+                <div class="scripture-list" id="scripture-list">
+                    <!-- Scripture choices are added by JavaScript. -->
+                </div>
+            </div>
+
+            <!-- SELECTED SCRIPTURE -->
+            <div
+                class="scripture-reading-card"
+                id="scripture-reading-card"
+                hidden
+            >
+                <p class="eyebrow">YOUR TIME IN THE WORD</p>
+
+                <h3 id="selected-scripture-reference">
+                    Selected Scripture
+                </h3>
+
+                <blockquote id="selected-scripture-text">
+                    Your selected passage will appear here.
+                </blockquote>
+
+                <p class="translation-note">
+                    Scripture translation: World English Bible (WEB)
+                </p>
+
+                <!-- ANNOTATIONS -->
+                <div class="scripture-annotation-area">
+                    <h3>What stands out to you?</h3>
+
+                    <p>
+                        Write down a thought, observation, question,
+                        or lesson you want to remember.
+                    </p>
+
+                    <label for="scripture-annotation">
+                        My annotations
+                    </label>
+
+                    <textarea
+                        id="scripture-annotation"
+                        rows="5"
+                        placeholder="What do you notice in this passage? Is there a word or message that stands out?"
+                    ></textarea>
+
+                    <label for="scripture-personal-notes">
+                        My personal notes
+                    </label>
+
+                    <textarea
+                        id="scripture-personal-notes"
+                        rows="5"
+                        placeholder="How does this scripture connect with your life? What would you like to remember?"
+                    ></textarea>
+
+                    <label for="scripture-prayer">
+                        A prayer inspired by this scripture
+                    </label>
+
+                    <textarea
+                        id="scripture-prayer"
+                        rows="5"
+                        placeholder="Write your prayer here..."
+                    ></textarea>
+
+                    <button
+                        type="button"
+                        class="primary-button"
+                        id="save-scripture-study"
+                    >
+                        Save my study 🤍
+                    </button>
+
+                    <p
+                        class="study-save-message"
+                        id="study-save-message"
+                    ></p>
+
+                    <p class="notes-storage-notice">
+                        🤍 Your scripture studies are saved in this browser
+                        on this device. They are not synced to other devices.
+                    </p>
+                </div>
+            </div>
+
+            <!-- PREVIOUSLY SAVED STUDIES -->
+            <div class="saved-studies-area">
+                <h3>My Scripture Studies</h3>
+
+                <p class="saved-notes-description">
+                    Return to passages you've spent time studying.
+                </p>
+
+                <div id="saved-scripture-studies">
+                    <div class="empty-state">
+                        <span class="empty-icon">📖</span>
+                        <h3>Your studies will appear here</h3>
+                        <p>
+                            Once you save a scripture study, you can revisit it.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PERSONAL NOTES AND ANNOTATIONS -->
+        <section class="section notes-section" id="notes">
+            <div class="section-heading">
+                <p class="eyebrow">A SPACE FOR YOUR THOUGHTS</p>
+                <h2>A Quiet Place to Write</h2>
+                <p>
+                    Write down what you're learning, questions you have,
+                    prayers, or thoughts that come to mind while reading
+                    God's Word.
+                </p>
+            </div>
+
+            <div class="notes-card">
+                <div class="notes-intro">
+                    <span class="notes-icon">✍️</span>
+                    <h3>Your Personal Scripture Journal</h3>
+                    <p>
+                        There is no right or wrong way to use this space.
+                        Take your time and write what's on your heart.
+                    </p>
+                </div>
+
+                <form id="note-form">
+                    <label for="note-title">Note title</label>
+
+                    <input
+                        type="text"
+                        id="note-title"
+                        placeholder="Example: Learning to trust God"
+                        maxlength="100"
+                        required
+                    >
+
+                    <label for="note-reference">
+                        Scripture reference (optional)
+                    </label>
+
+                    <input
+                        type="text"
+                        id="note-reference"
+                        placeholder="Example: Proverbs 3:5-6"
+                        maxlength="100"
+                    >
+
+                    <label for="note-content">
+                        Your thoughts and reflections
+                    </label>
+
+                    <textarea
+                        id="note-content"
+                        rows="7"
+                        placeholder="What stood out to you? What did you learn? Is there something you want to pray about?"
+                        required
+                    ></textarea>
+
+                    <button
+                        type="submit"
+                        class="primary-button save-note-button"
+                        id="save-note-button"
+                    >
+                        Save my reflection
+                    </button>
+                </form>
+
+                <p class="notes-storage-notice">
+                    🤍 Your notes are saved in this browser on this device.
+                    They are not synced to other devices.
+                </p>
+            </div>
+
+            <div class="saved-notes-area">
+                <h3>Your Reflections</h3>
+
+                <p class="saved-notes-description">
+                    The thoughts and lessons you choose to keep.
+                </p>
+
+                <div id="saved-notes-list">
+                    <div class="empty-state">
+                        <span class="empty-icon">🌱</span>
+                        <h3>Your journal is waiting</h3>
+                        <p>
+                            Your saved reflections will appear here.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PRAYER SECTION -->
+        <section class="section prayer-section" id="prayer">
+            <div class="prayer-content">
+                <p class="eyebrow">A MOMENT WITH GOD</p>
+
+                <h2>You Can Always Come to Him</h2>
+
+                <blockquote>
+                    "Casting all your worries on him,
+                    because he cares for you."
+                </blockquote>
+
+                <p class="prayer-reference">1 Peter 5:7</p>
+
+                <p>
+                    You don't need perfect words to pray.
+                    You can come as you are, with whatever is on your heart.
+                </p>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <p>Made with care 🤍</p>
+
+        <p>
+            May this little space always remind you to seek peace
+            and spend time with God.
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
